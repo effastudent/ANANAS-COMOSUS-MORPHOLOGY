@@ -1,0 +1,6 @@
+{
+  "name": "Morfologi Nanas MD2 — Tanah Gambut",
+  "description": "Interactive 3D MD2 pineapple (Ananas comosus (L.) Merr.) morphological simulator in peat soil for bilingual agronomy presentations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
